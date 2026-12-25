@@ -1,9 +1,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
-import data from "../data";
-
-export default () => {
+export default ({ data }) => {
   return data.map((item) => <Accordion key={item.category} item={item} />);
 };
 
